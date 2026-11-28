@@ -1,0 +1,15 @@
+bin/
+obj/
+build/
+.vs/
+*.user
+*.suo
+*.ipch
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.log
+third_party/
+shots/*.bmp
+~$*
